@@ -67,11 +67,8 @@ a { color: var(--teal-deep); }
   font-weight: 800; font-size: 1.15rem; letter-spacing: -0.01em;
   color: var(--ink); text-decoration: none;
 }
-.brand-dot {
-  width: 14px; height: 14px; border-radius: 50%;
-  background: var(--coral);
-  box-shadow: 0 0 0 5px rgba(255, 107, 87, 0.18);
-}
+/* Company wordmark (adopted logo, Nov 28). Height set here; width follows the SVG's ratio. */
+.brand-logo { display: block; height: 34px; width: auto; }
 
 .nav {
   width: 100%;
