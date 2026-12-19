@@ -3,8 +3,8 @@
    ===== THE ONE CEO STEP =====
    Paste the Web3Forms access key between the quotes below, commit, push.
    The key is made for public web pages. It only lets people SEND to our
-   inbox; it can't read anything. Submissions go to the email the key was
-   created with (ItsFridaySantos@gmail.com, per the CEO, Nov 22).
+   inbox; it can't read anything. Submissions go to the address set as the
+   key's destination (hello@onthedotapp.ca, forwarded to the team inbox; W-5).
 
    While the key is empty, the forms stay hidden and visitors see the
    email link instead, so the live site never shows a form that can't send.
@@ -13,7 +13,7 @@
 */
 const FORM_ACCESS_KEY = "eb69f7f8-b5fe-4ad3-98ae-d278b0f86c24";
 const FORM_ENDPOINT = "https://api.web3forms.com/submit";
-const FALLBACK_EMAIL = "ItsFridaySantos@gmail.com";
+const FALLBACK_EMAIL = "hello@onthedotapp.ca";
 
 (function () {
   const forms = document.querySelectorAll("form[data-otd-form]");
