@@ -96,8 +96,9 @@ a { color: var(--teal-deep); }
   transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
 }
 .btn:hover { transform: translateY(-1px); }
-.btn-primary { background: var(--coral); color: #fff; box-shadow: 0 8px 20px rgba(255, 107, 87, 0.30); }
-.btn-primary:hover { background: #F25643; }
+/* Coral-ink, as in the Money app: white on --coral was 2.8:1 (fails WCAG AA); #B42318 is 6.57:1. */
+.btn-primary { background: #B42318; color: #fff; box-shadow: 0 8px 20px rgba(180, 35, 24, 0.25); }
+.btn-primary:hover { background: #9A1D13; }
 .btn-ghost { background: #fff; color: var(--teal-deep); border: 2px solid var(--line); }
 .btn-ghost:hover { border-color: var(--teal); }
 
@@ -181,7 +182,7 @@ a { color: var(--teal-deep); }
 .badge {
   display: inline-block; padding: 5px 12px; border-radius: 999px;
   font-size: 0.8rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase;
-  background: #FFE4DF; color: #C23B28;
+  background: #FFE4DF; color: #B42318; /* was #C23B28, 4.41:1; now 5.45:1 (WCAG AA) */
 }
 .ticks { list-style: none; padding: 0; margin: 0 0 22px; }
 .ticks li { position: relative; padding-left: 30px; margin-bottom: 10px; }
